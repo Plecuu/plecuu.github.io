@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Plecuu's Homepage</title>
+        <link rel="stylesheet" href="main.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="icon" type="image/x-icon" href="Images/favicon.png">
+    </head>
+    <body>
+        <h1>All Resources</h1>
+        <hr>
+        <nav><a href="index.html">Home</a> | <a href="guides.html">Guides</a> | <a href="search.html">All Resources</a></nav>
+        <hr><br>
+        <details class="border">
+            <!-- Icons are WIP. Icons will give information about the source like what type of website, if it's recommended for beginners or advanced players, etc. -->
+            <summary class="center box">Icons</summary>
+            <span><b>Work In Progress Feature</b></span>
+        </details>
+        <br>
+        <input id="search" oninput="search()" placeholder="..."> <!-- Non-case sensitive searchbar-->
+        <div id="sources"></div>
+
+        <script src="search.js"></script>
+    </body>
+</html>
