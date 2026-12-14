@@ -53,6 +53,17 @@ iframe {
 
 .guide {
     font-family: "IBM Plex Sans KR";
+    width: 70%;
+    margin-left: 10%;
+    padding: 5%;
+    border: 2px solid gray;
+    border-radius: 15px;
+    font-size: 135%;
+    line-height: 1.8;
+}
+
+li + li {
+    margin-top: 1vh;
 }
 
 .guide > img {
@@ -160,12 +171,13 @@ h1, h2 {
 }
 
 .sourceArea {
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.25);
     width: 95%;
 
     margin: 0% 2.5%;
     background-color: #303030;
     border-radius: 15px;
+    border: 2px solid lightblue;
 }
 
 .sourceImg {
